@@ -1,0 +1,6 @@
+{
+	"meta": {
+		"title": "Memory files",
+		"description": "Unified memory file (name-path pair) manager: pick a memory file in the composer to replace the automatically injected AGENTS.md, and use the subagent_memory tool to assign memory to child agents by entry name/path or by provider/model routing."
+	}
+}
